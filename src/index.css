@@ -1,13 +1,39 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --color-ink: #22272e;
+  --color-panel: #292f38;
+  --color-panel-soft: #303741;
+  --color-accent: #ed5961;
+  --color-muted: #aab2bd;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+:root {
+  color-scheme: dark;
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #22272e;
+  color: #f4f5f7;
+  font-optical-sizing: auto;
+  scroll-behavior: smooth;
+}
+
+* { box-sizing: border-box; }
+body { min-width: 320px; min-height: 100vh; margin: 0; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible, button:focus-visible { outline: 2px solid #ed5961; outline-offset: 4px; }
+::selection { background: rgb(237 89 97 / 30%); }
+
+@media print {
+  :root, body { background: #fff !important; color: #171717 !important; }
+  .no-print { display: none !important; }
+  .print-surface { background: #fff !important; border-color: #ddd !important; box-shadow: none !important; }
+  .print-text { color: #222 !important; }
+  a { color: #222 !important; }
+  .page-shell { max-width: none !important; padding: 0 !important; }
 }

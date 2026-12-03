@@ -1,26 +1,30 @@
 # Mikey Wagner Resume
 
-## Built with React, React-Router + SCSS 
+A React resume and project portfolio built with Vite and Tailwind CSS 4, deployed to GitHub Pages.
 
-In the project directory, you can run:
+## Requirements
 
-### `yarn start`
+- Node.js 22+
+- npm 10+
 
-Runs the app in the development mode.<br />
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+## Local development
 
-The page will reload if you make edits.<br />
-You will also see any lint errors in the console.
+```bash
+npm install
+npm run dev
+```
 
-### `yarn test`
+## Production build
 
-Launches the test runner in the interactive watch mode.<br />
+```bash
+npm run build
+npm run preview
+```
 
-### `yarn build`
+Vite writes the production site to `dist/`.
 
-Builds the app for production to the `build` folder.<br />
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## GitHub Pages deployment
 
-The build is minified and the filenames include the hashes.<br />
-Your app is ready to be deployed!
+The project is configured for the repository site at `https://michaelwagner.github.io/resume/` and uses `HashRouter`, so client-side routes work on GitHub Pages without a custom server-side rewrite. The GitHub Actions workflow builds the app and deploys `dist/` whenever changes are pushed to `master`.
 
+If your default branch is not `master`, update `.github/workflows/deploy.yml` to match it. In the repository's **Settings → Pages**, select **GitHub Actions** as the build and deployment source.
