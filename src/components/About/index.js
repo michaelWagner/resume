@@ -55,9 +55,9 @@ const About = (props) => {
             <span>About</span>
           </h4>
           <p>
-            Senior Software Engineer with over 9 years of experience building
-            fast and responsive applications for high-impact clients. Skilled in
-            Vue, React, Angular, JavaScript, CSS, Tailwind, and TypeScript.
+            Senior Software Engineer with 11+ years building fast, reliable interfaces
+            for complex infrastructure products and high-profile brands. Skilled in
+            React, Vue, Angular, TypeScript, Python, and CSS.
           </p>
           <p>
             <em>
@@ -68,16 +68,16 @@ const About = (props) => {
         <div className="card-section">
           <h4 className="section-header text-muted">
             <span>Work Experience</span>
-            </h4>
-          <hr/>
+          </h4>
+          <hr />
           <ul className="experience-list">
-            {work.map((experience, id) => 
+            {work.map((experience, id) =>
               <li className="experience-item" key={id}>
                 <div className="header">
                   <strong>{experience.position}</strong> - {
                     experience.website
-                    ? <a href={experience.website} target="_blank" rel="noopener noreferrer">{experience.company}</a>
-                    : <span className="experience-company">{experience.company}</span>
+                      ? <a href={experience.website} target="_blank" rel="noopener noreferrer">{experience.company}</a>
+                      : <span className="experience-company">{experience.company}</span>
                   }
                 </div>
                 <div className="dates text-muted">
@@ -85,8 +85,8 @@ const About = (props) => {
                   {' - '}
                   {
                     experience.endDate === 'Present'
-                    ? <small>{experience.endDate}</small>
-                    : <small><Moment format="MMM YYYY">{experience.endDate}</Moment></small>
+                      ? <small>{experience.endDate}</small>
+                      : <small><Moment format="MMM YYYY">{experience.endDate}</Moment></small>
                   }
                 </div>
                 <ul className="highlights">
@@ -125,7 +125,7 @@ const About = (props) => {
           <h4 className="section-header text-muted">
             <span>References</span>
           </h4>
-          <hr/>
+          <hr />
           <div className="reference-list">
             {references.map((reference, id) =>
               <div key={id}>
@@ -146,7 +146,7 @@ const About = (props) => {
           <h4 className="section-header text-muted">
             <span>Skills</span>
           </h4>
-          <hr/>
+          <hr />
           <div className="skills-list">
             {skills.map((skillItem, itemId) =>
               <div className="skill-item" key={itemId}>
@@ -160,13 +160,13 @@ const About = (props) => {
         <div className="card-section">
           <h4 className="section-header text-muted">
             <span>Education</span>
-            </h4>
-          <hr/>
+          </h4>
+          <hr />
           <ul className="experience-list">
-            {education.map((school, id) => 
+            {education.map((school, id) =>
               <li className="education-item" key={id}>
                 <div className="header">
-                {school.area}, {school.studyType} {isMobile && '-'} <span className="school-name">{school.institution}</span>
+                  {school.area}, {school.studyType} {isMobile && '-'} <span className="school-name">{school.institution}</span>
                 </div>
                 <div className="dates text-muted">
                   <small><Moment format="MMM YYYY">{school.startDate}</Moment></small>

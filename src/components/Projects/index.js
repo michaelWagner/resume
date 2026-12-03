@@ -14,24 +14,26 @@ const Projects = (props) => {
               <h4 className="section-header text-muted">
                 <span>Projects</span>
               </h4>
-              <hr/>
+              <hr />
             </div>
           }
           <div className="card-section" id={project.anchor}>
-            <div className="project-image-container">
-              <img src={project.image} alt={project.name} loading="lazy" />
-            </div>
             <h4 className="section-header">
               {
                 project.url
-                ? (
-                  <>
-                    <span className="arrow-right">→</span> <a href={project.url}>{project.name}</a>
-                  </>
-                )
-                : <span>{project.name}</span>
+                  ? (
+                    <>
+                      <span className="arrow-right">→</span> <a href={project.url}>{project.name}</a>
+                    </>
+                  )
+                  : <span>{project.name}</span>
               }
             </h4>
+            <div className="project-image-container">
+              {
+                project?.image && <img src={project.image} alt={project.name} loading="lazy" />
+              }
+            </div>
             <div className="section-description">
               <small>{project.description}</small>
             </div>

@@ -14,7 +14,7 @@ body {
 
 .nav-container {
   margin: 0 10% 40px;
-  padding: 0; 
+  padding: 0;
   .nav {
     text-align: right;
     display: block;
@@ -52,18 +52,16 @@ a, Link {
   border-radius: 5px;
   margin-bottom: 25px;
   border-color: #22272e;
-  padding: 0 7% 5%;
+  padding: 0 7% 0;
   background-color: #22272e;
   .card-section {
     color: #fff;
     text-align: left;
-    &:not(:first-of-type) {
-      padding-top: 40px;
-    }
     .section-header {
       font-size: 21px;
       font-variant-caps: all-small-caps;
       line-height: 1.2;
+      margin-bottom: 24px;
       color: #E94048;
       i {
         margin-right: 10px;
