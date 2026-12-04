@@ -42,7 +42,6 @@ export default function About({ resume }) {
               />
             )}
             <div className="min-w-0">
-              <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-accent">Portfolio &amp; resume</p>
               <h1 className="font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">{basics.name}</h1>
               <p className="mt-2 text-lg text-slate-300">{basics.label}</p>
               <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-400">
@@ -96,7 +95,7 @@ export default function About({ resume }) {
                   {relatedProjects.length > 0 && (
                     <div className="mt-4 flex flex-wrap gap-3">
                       {relatedProjects.map((project) => (
-                        <Link key={project.anchor || project.name} to={`/resume/projects#${project.anchor}`} className="group inline-flex items-center gap-2 text-xs font-semibold text-accent hover:text-white">
+                        <Link key={project.anchor || project.name} to={`/projects#${project.anchor}`} className="group inline-flex items-center gap-2 text-xs font-semibold text-accent hover:text-white">
                           <span className="h-1.5 w-1.5 rounded-full bg-accent" />{project.name}<span aria-hidden="true" className="transition-transform group-hover:translate-x-1">→</span>
                         </Link>
                       ))}
@@ -131,7 +130,19 @@ export default function About({ resume }) {
           <SectionHeading>Skills</SectionHeading>
           <div className="flex flex-wrap gap-2">
             {skills.flatMap((group) => group.keywords ?? []).map((skill, index) => (
-              <span key={`${skill}-${index}`} className="rounded-lg bg-white/[0.06] px-2.5 py-1.5 text-xs font-medium text-slate-300">{skill}</span>
+              <span
+                key={`${skill}-${index}`}
+                className="
+                  rounded-lg bg-white/[0.06] px-2.5 py-1.5
+                  text-xs font-medium text-slate-300
+                  transition-all duration-200 ease-out
+                  hover:scale-[1.05]
+                  hover:bg-white/[0.10]
+                  hover:text-white
+                "
+              >
+                {skill}
+              </span>
             ))}
           </div>
         </section>
@@ -149,7 +160,7 @@ export default function About({ resume }) {
           </div>
         </section>
 
-        <Link to="/resume/projects" className="group flex items-center justify-between rounded-2xl border border-accent/30 bg-accent/[0.08] p-5 transition hover:border-accent/70 hover:bg-accent/[0.13]">
+        <Link to="/projects" className="group flex items-center justify-between rounded-2xl border border-accent/30 bg-accent/[0.08] p-5 transition hover:border-accent/70 hover:bg-accent/[0.13]">
           <span>
             <span className="block text-sm font-semibold text-white">Selected projects</span>
             <span className="mt-1 block text-xs text-slate-400">A closer look at my work</span>

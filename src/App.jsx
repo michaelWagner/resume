@@ -12,7 +12,7 @@ export default function App({ resume }) {
       <header className="no-print border-b border-white/[0.07]">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-5 sm:px-8">
           <NavLink
-            to="/resume/about"
+            to="/about"
             aria-label="Mikey Wagner"
             className="group inline-grid font-display text-lg font-bold tracking-tight text-white"
           >
@@ -35,19 +35,19 @@ export default function App({ resume }) {
             </span>
           </NavLink>
           <nav aria-label="Main navigation" className="flex items-center gap-1">
-            <NavLink to="/resume/about" className={navClass}>About</NavLink>
-            <NavLink to="/resume/projects" className={navClass}>Projects</NavLink>
+            <NavLink to="/about" className={navClass}>About</NavLink>
+            <NavLink to="/projects" className={navClass}>Projects</NavLink>
           </nav>
         </div>
       </header>
 
       <main className="page-shell mx-auto max-w-6xl px-5 py-10 sm:px-8 sm:py-14">
         <Routes>
-          <Route path="/resume/about" element={<About resume={resume} />} />
-          <Route path="/resume/projects" element={<Projects projects={resume.projects ?? []} />} />
-          <Route path="/resume" element={<Navigate to="/resume/about" replace />} />
-          <Route path="/" element={<Navigate to="/resume/about" replace />} />
-          <Route path="*" element={<Navigate to="/resume/about" replace />} />
+          <Route path="/about" element={<About resume={resume} />} />
+          <Route path="/projects" element={<Projects projects={resume.projects ?? []} />} />
+          <Route path="/resume" element={<Navigate to="/about" replace />} />
+          <Route path="/" element={<Navigate to="/about" replace />} />
+          <Route path="*" element={<Navigate to="/about" replace />} />
         </Routes>
       </main>
       <footer className="no-print border-t border-white/[0.07] px-5 py-7 text-center text-xs text-slate-500">

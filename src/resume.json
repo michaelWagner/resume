@@ -1,23 +1,20 @@
 {
-  "meta": { "theme": "kwan" },
+  "meta": {
+    "theme": "kwan"
+  },
   "basics": {
     "name": "Mikey Wagner",
     "label": "Senior Software Engineer",
     "picture": "images/mikey-red.jpg",
     "email": "wagnerdmike@gmail.com",
-    "summary": "Senior Software Engineer with 11+ years building fast, reliable interfaces for complex infrastructure products. Strongest in React, Vue, Python, TypeScript, and Tailwind, with a track record of turning legacy codebases into maintainable systems and shipping products that become top revenue drivers. I have spent years touring the world in bands and have eaten more spicy food than most emergency rooms have seen.",
-    "background": "Currently at Zayo, I built an internal component library in React, Tailwind, and TypeScript that consolidated 40+ duplicated components into a single tested, documented system — enabling a full React and Node upgrade and reducing bug maintenance across the org. I also architected a NOC tooling suite of dashboards, analytics, and automation that significantly reduced triage time for network operations engineers. Before that at PacketFabric, I led frontend engineering for Cloud Router — connecting AWS, Google Cloud, and Azure environments — from early development through becoming the company's top revenue-generating product. Earlier, while contracting for Google through Left Field Labs, I was one of a small team of engineers who built Collaboration of the Cosmos, a flagship interactive experience for Google I/O 2020. Throughout my career I have delivered under tight deadlines for clients including Honda, AT&T, AWS, Intuit, Walmart, and more.",
+    "summary": "Senior Software Engineer with 11+ years building fast, reliable interfaces for complex infrastructure products. Strongest in React, Vue, Python, TypeScript, and Tailwind, with a track record of turning legacy codebases into maintainable systems and shipping products that become top revenue drivers. Additionally, I have spent years touring the world in bands and have eaten nearly as much spicy food as Sean Evans on Hot Ones.",
+    "background": "Currently at Zayo, I built an internal component library in React, Tailwind, and TypeScript that consolidated 40+ duplicated components into a single tested, documented system - enabling a full React and Node upgrade and reducing bug maintenance across the org. I also architected a NOC tooling suite of dashboards, analytics, and automation that significantly reduced triage time for network operations engineers. Before that at PacketFabric, I led frontend engineering for Cloud Router, connecting AWS, Google Cloud, and Azure environments, from early development through becoming the company's top revenue-generating product. Earlier, while contracting for Google through Left Field Labs, I was one of a small team of engineers who built Collaboration of the Cosmos, a flagship interactive experience for Google I/O 2020. Throughout my career I have delivered under tight deadlines for clients including Honda, AT&T, AWS, Intuit, Walmart, and more.",
     "location": {
       "city": "Los Angeles",
       "countryCode": "US",
       "region": "California"
     },
     "profiles": [
-      {
-        "network": "Instagram",
-        "username": "mikeythekid",
-        "url": "https://instagram.com/mikeythekid"
-      },
       {
         "network": "Linkedin",
         "username": "mikeywagner",
@@ -27,6 +24,11 @@
         "network": "Github",
         "username": "michaelwagner",
         "url": "https://github.com/michaelWagner"
+      },
+      {
+        "network": "Instagram",
+        "username": "mikeythekid",
+        "url": "https://instagram.com/mikeythekid"
       }
     ]
   },
@@ -38,9 +40,9 @@
       "startDate": "2024-10-01",
       "endDate": "Present",
       "highlights": [
-        "Built an internal component library in React, Tailwind, and TypeScript, consolidating hundreds of duplicated components into one tested, documented system. Migrated off react-bootstrap-table, enabling React and Node upgrades and reducing ongoing bug maintenance across the org.",
-        "Architected a NOC tooling suite of dashboards, analytics, and automation that significantly reduced triage time for network operations engineers, eliminating swivelchairing and saving thousands of engineer-hours annually.",
-        "Primary frontend resource across multiple product teams; resolves production issues rapidly for an active internal user base."
+        "Architected a Network Operations tooling suite with dashboards, analytics, and workflow automation that cut incident triage time and saves approximately 15,000 engineer-hours annually.",
+        "Built a shared component library using React, Tailwind, TypeScript, and Storybook, consolidating hundreds of duplicated components into one tested, documented design system. Replaced legacy Bootstrap tables with TanStack Table, helping enable React and Node upgrades while reducing ongoing maintenance.",
+        "Led frontend architecture across multiple internal products, delivering features, resolving production issues, and improving developer productivity through reusable UI patterns."
       ]
     },
     {
@@ -50,10 +52,10 @@
       "startDate": "2020-06-14",
       "endDate": "2024-09-01",
       "highlights": [
-        "Led frontend engineering for Cloud Router, a product connecting AWS, Google Cloud, and Azure environments, from early development through becoming PacketFabric's top revenue-generating product.",
-        "Drove codebase migration to Vue3, React, and TypeScript, improving load times, developer velocity, and long-term maintainability.",
-        "Built a Tailwind and Storybook component library adopted across multiple applications, reducing UI inconsistency and speeding up feature development.",
-        "Mentored junior engineers through code reviews and pairing sessions, introducing standards that improved PR quality and reduced revision cycles across the team."
+        "Led frontend development for Cloud Router, connecting customer networks across AWS, Google Cloud, and Azure. Helped take the product from its early stages to PacketFabric's top revenue-generating product.",
+        "Led parts of the migration to Vue 3, React, and TypeScript, improving load times and making the codebase easier to work in and maintain.",
+        "Built a Tailwind and Storybook component library used across multiple applications, giving teams a more consistent UI and a faster way to build features.",
+        "Worked with and mentored junior engineers through code reviews and pairing, helping improve PR quality and reduce back-and-forth."
       ]
     },
     {
@@ -63,9 +65,9 @@
       "startDate": "2019-11-01",
       "endDate": "2020-05-19",
       "highlights": [
-        "Core engineer on the small team contracted by Google to build Collaboration of the Cosmos, a flagship interactive experience for Google I/O 2020, one of Google's highest-profile annual developer events.",
-        "Built and maintained responsive, cross-browser applications across multiple Google products to Google's internal quality and performance standards.",
-        "Contributed to team code reviews and engineering sessions in a fast-paced contracting environment with tight delivery expectations."
+        "Part of a small team contracted by Google to build Collaboration of the Cosmos, an interactive experience for Google I/O 2020.",
+        "Built and maintained responsive, cross-browser applications for Google products, with a focus on quality and performance.",
+        "Contributed to code reviews and engineering discussions on a fast-moving team with tight delivery dates."
       ]
     },
     {
@@ -75,8 +77,8 @@
       "startDate": "2017-08-01",
       "endDate": "2019-10-01",
       "highlights": [
-        "Delivered production frontend applications for enterprise clients including Honda, AT&T, AWS, and Intuit, adapting across React, Angular, AngularJS, and Vue per project requirements.",
-        "Maintained high code quality through rigorous code reviews, QA participation, and documented engineering processes that helped junior engineers onboard faster."
+        "Built production frontend applications for clients including Honda, AT&T, AWS, and Intuit, working across React, Angular, AngularJS, and Vue depending on the project.",
+        "Worked closely with the team on code reviews, QA, and documentation, helping keep projects consistent and making it easier for new engineers to get up to speed."
       ]
     },
     {
@@ -86,8 +88,8 @@
       "startDate": "2015-09-01",
       "endDate": "2017-03-01",
       "highlights": [
-        "Built and deployed websites for Fortune 100 clients including Walmart and Publix, partnering with design teams to meet tight deadlines.",
-        "Worked across React, Node.js, C#, ASP.NET, and PostgreSQL, consistently following accessibility and performance standards."
+        "Built and launched websites for clients including Walmart and Publix, working with designers to turn their ideas into polished, responsive experiences on tight timelines.",
+        "Worked across React, Node.js, C#, ASP.NET, and PostgreSQL, with an emphasis on accessibility, performance, and getting the details right."
       ]
     },
     {
@@ -97,8 +99,8 @@
       "startDate": "2013-06-01",
       "endDate": "2017-10-01",
       "highlights": [
-        "Designed and built the music staff widget, a drag-and-drop JavaScript and Python interface for teaching music theory interactively.",
-        "Partnered with Google developers using TDD with Jasmine and Karma across feature work, hotfixes, and release documentation."
+        "Designed and built the music staff widget, a drag-and-drop JavaScript and Python tool that lets people learn music theory through interactive exercises.",
+        "Worked with Google developers on features, fixes, and releases, using Jasmine and Karma for test-driven development."
       ]
     },
     {
@@ -107,9 +109,9 @@
       "startDate": "2017-03-01",
       "endDate": "2017-08-01",
       "highlights": [
-        "Rapidly built websites and custom WordPress themes for multiple clients.",
-        "Implemented pixel-perfect and responsive front-end designs based on designer mockups.",
-        "Conducted regular maintenance and security updates for existing sites."
+        "Built websites and custom WordPress themes for a range of clients.",
+        "Turned design mockups into responsive, detail-focused frontends.",
+        "Handled ongoing maintenance and security updates for existing sites."
       ]
     },
     {
@@ -119,106 +121,132 @@
       "startDate": "2010-08-01",
       "endDate": "Present",
       "highlights": [
-        "Toured internationally, performed live, and released albums on Warner Bros Records.",
-        "Made appearances on television and radio including the Tonight Show, Conan, Jimmy Kimmel, and KROQ."
+        "Toured internationally, performed live, and released albums on Warner Bros. Records.",
+        "Appeared on television and radio, including The Tonight Show, Conan, Jimmy Kimmel, and KROQ."
       ]
     }
   ],
   "projects": [
     {
       "name": "Zayo NOC Tooling",
-      "description": "Architected a suite of internal tooling for Zayo's Network Operations Center, including dashboards, analytics graphs, and workflow automation that significantly reduced engineer triage time and eliminated manual swivelchairing across systems.",
+      "description": "A suite of internal tools for Zayo's Network Operations Center, bringing dashboards, analytics, and workflow automation together so engineers can investigate and resolve network issues without jumping between systems.",
       "highlights": [
-        "Built using React, TypeScript, Python, FastAPI, PostgreSQL, GraphQL, AWS, and Azure",
-        "Reduced NOC engineer triage time and saved thousands of engineer-hours annually",
-        "Replaced fragmented manual workflows with unified dashboards and automation"
+        "Developed shared dashboards and automated workflows that streamlined network incident investigation and response",
+        "Helped reduce triage time, contributing to an estimated 15,000 engineering hours saved annually",
+        "Connected operational data across systems to give engineers a clearer view of network health and activity"
       ],
       "keywords": [
-        "Zayo", "NOC", "Network Operations", "Dashboards"
+        "React",
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "AWS",
+        "Azure",
+        "Network Operations",
+        "Automation",
+        "Data Visualization"
       ],
       "anchor": "zayo",
-      "roles": [
-        "Senior Software Engineer"
-      ],
+      "roles": ["Senior Software Engineer"],
       "company": "Zayo Group",
       "type": "application"
     },
     {
       "name": "PacketFabric",
-      "description": "Created innovative tools to automate and simplify the way consumers provision and allocate their networks internally and across all major Cloud Service Providers.",
+      "description": "Tools that help customers provision and manage network connections across their own infrastructure and major cloud providers.",
       "image": "images/packetfabric-portal-dark.png",
       "highlights": [
-        "Built using Vue3, AngularJS, Tailwind, Storybook, Python, PostgreSQL",
-        "Led Cloud Router from early development to PacketFabric's top revenue-generating product",
-        "Built a Tailwind and Storybook component library adopted across multiple applications"
+        "Helped take Cloud Router from early development to PacketFabric's top revenue-generating product",
+        "Built reusable interface components and patterns adopted across multiple customer-facing applications",
+        "Contributed to the evolution of the customer portal, making complex network services easier to configure and manage"
       ],
       "keywords": [
-        "PacketFabric", "NaaS", "Cloud Services"
+        "Vue 3",
+        "AngularJS",
+        "Python",
+        "Tailwind CSS",
+        "Storybook",
+        "PostgreSQL",
+        "NaaS",
+        "Cloud Networking"
       ],
       "url": "https://www.packetfabric.com",
       "anchor": "packetfabric",
-      "roles": [
-        "Senior Software Engineer"
-      ],
+      "roles": ["Senior Software Engineer"],
       "company": "PacketFabric",
       "type": "application"
     },
     {
-      "name": "Google IO Save the Date",
-      "description": "Each year, Google I/O has a virtual scavenger hunt for developers as a teaser to get folks excited about their event. In early 2020, we created a highly interactive and visually exciting game built for Google developers to collaboratively reveal the dates for the upcoming Google I/O event.",
+      "name": "Google I/O Save the Date",
+      "description": "A collaborative scavenger hunt created as a lead-up to Google I/O 2020. Players worked through visual puzzles together to uncover the conference dates.",
       "image": "images/google-io.png",
       "highlights": [
-        "Built using Preact, MobX, Firebase, PixiJS, and TypeScript",
-        "Praised by developers on Twitter and Reddit for being interactive, challenging, and unable to hack",
-        "Collaborative application where players solve visual graph theory puzzles to complete levels and reveal a secret message: the dates for the conference"
+        "Built an interactive, multiplayer puzzle experience centered around graph theory and visual problem-solving",
+        "Designed challenges that required players to collaborate and piece together clues to reveal a hidden message",
+        "The experience drew attention from developers on Twitter and Reddit for its creativity and difficulty"
       ],
       "keywords": [
-        "Google", "IO", "Events"
+        "Google",
+        "Preact",
+        "MobX",
+        "Firebase",
+        "PixiJS",
+        "TypeScript",
+        "Interactive Experiences",
+        "Game Development"
       ],
-      "url": "https://events.google.com/io/mission/",
+      "url": "https://www.theverge.com/2020/1/23/21078702/google-io-2020-developer-event-teaser-mission-game-puzzle-date",
       "anchor": "googleio",
-      "roles": [
-        "Front End Developer"
-      ],
+      "roles": ["Front End Developer"],
       "company": "Left Field Labs",
       "type": "application"
     },
     {
       "name": "AWS AI Game",
-      "description": "Accomplice teamed up with Accenture to deliver an interactive game that integrated AWS's machine learning and facial recognition at the 2017 AWS RE:INVENT convention in Las Vegas. Continuously learning from human input, the AI got smarter and smarter as AWS re:Invent went on.",
+      "description": "An interactive game built by Accomplice with Accenture for AWS re:Invent 2017. Using machine learning and facial recognition, the experience adapted to player input throughout the event.",
       "image": "images/aws4.jpg",
       "highlights": [
-        "Built using Angular, Amazon Rekognition, and TypeScript",
-        "Multi-player game showcasing AWS facial recognition tech",
-        "Showcased at AWS re:Invent convention in Las Vegas"
+        "Developed a multiplayer game that demonstrated AWS facial-recognition technology in an interactive setting",
+        "Integrated real-time player input with machine-learning features to evolve the experience over the course of the event",
+        "Showcased at AWS re:Invent in Las Vegas"
       ],
       "keywords": [
-        "AWS", "Amazon", "AI"
+        "AWS",
+        "Amazon Rekognition",
+        "Machine Learning",
+        "AI",
+        "Angular",
+        "TypeScript",
+        "Interactive Experiences"
       ],
       "anchor": "aws",
-      "roles": [
-        "Front End Developer"
-      ],
+      "roles": ["Front End Developer"],
       "company": "Accomplice",
       "type": "application"
     },
     {
       "name": "Oppia",
-      "description": "Oppia is an online and open source learning tool that enables anyone to easily create and share interactive activities. These activities, called explorations, simulate a one-on-one conversation with an intelligent tutor. Oppia supports learning by doing.",
+      "description": "An open-source learning platform where people can create and share interactive lessons. Its activities, called explorations, are designed to feel like a one-on-one conversation with a tutor.",
       "image": "images/oppia.png",
       "highlights": [
-        "Built using AngularJS, Python, HTML5, jQuery, Bootstrap, Protractor, and Karma",
-        "Open source and highly extensible EdTech platform",
-        "Maintained by a small team of Google developers"
+        "Contributed to an open-source platform for creating interactive, conversation-based learning experiences",
+        "Developed frontend features for educational activities designed to guide learners through concepts step by step",
+        "Collaborated with a small development team alongside contributors from Google"
       ],
       "keywords": [
-        "Google", "Opensource", "EdTech"
+        "Google",
+        "Python",
+        "AngularJS",
+        "JavaScript",
+        "HTML5",
+        "Test-Driven Development",
+        "Open Source",
+        "EdTech"
       ],
       "url": "https://www.oppia.org/",
       "anchor": "oppia",
-      "roles": [
-        "Front End Developer"
-      ],
+      "roles": ["Front End Developer"],
       "company": "Oppia",
       "type": "application"
     }

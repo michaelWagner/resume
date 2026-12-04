@@ -20,15 +20,20 @@ export default function Projects({ projects = [] }) {
           <h1 className="font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">Projects</h1>
           <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-400">A selection of products, tools, and experiences I've helped design and build.</p>
         </div>
-        <Link to="/resume/about" className="no-print text-sm font-semibold text-slate-400 transition hover:text-white">← Back to resume</Link>
+        <Link to="/about" className="no-print text-sm font-semibold text-slate-400 transition hover:text-white">← Back to resume</Link>
       </div>
 
       <div className="space-y-7">
         {projects.map((project, index) => (
           <article id={project.anchor} key={project.anchor || project.name} className="scroll-mt-8 overflow-hidden rounded-3xl border border-white/[0.08] bg-panel">
             {project.image && (
-              <div className="overflow-hidden border-b border-white/[0.08] bg-[#1b2026]">
-                <img src={assetUrl(project.image)} alt={`${project.name} project preview`} loading="lazy" className="max-h-[440px] w-full object-contain object-center" />
+              <div className="group overflow-hidden p-9 border-b border-white/[0.08] bg-[#1b2026]">
+                <img
+                  src={assetUrl(project.image)}
+                  alt={`${project.name} project preview`}
+                  loading="lazy"
+                  className="max-h-[440px] w-full object-contain object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                />
               </div>
             )}
             <div className="p-6 sm:p-8">
@@ -48,7 +53,18 @@ export default function Projects({ projects = [] }) {
               )}
               {project.keywords?.length > 0 && (
                 <div className="mt-6 flex flex-wrap gap-2">
-                  {project.keywords.map((keyword) => <span key={keyword} className="rounded-lg bg-white/[0.06] px-2.5 py-1.5 text-xs text-slate-400">{keyword}</span>)}
+                  {project.keywords.map((keyword) => <span key={keyword} className="
+                    rounded-lg bg-white/[0.06] px-2.5 py-1.5
+                    text-xs font-medium text-slate-300
+                    transition-all duration-200 ease-out
+                    hover:scale-[1.05]
+                    hover:bg-white/[0.10]
+                    hover:text-white
+                  "
+                  >
+                    {keyword}
+                  </span>
+                  )}
                 </div>
               )}
             </div>
